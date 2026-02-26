@@ -1,6 +1,6 @@
 source 'https://rubygems.org'
 
-gem 'rails', '3.2.2'
+gem 'rails', '8.1.2'
 gem 'sqlite3'
 gem 'devise'
 gem 'jquery-rails'
@@ -8,8 +8,8 @@ gem 'anjlab-bootstrap-rails', '>= 2.0', :require => 'bootstrap-rails'
 gem "draper"
 
 group :assets do
-  gem 'sass-rails',   '~> 3.2.3'
-  gem 'coffee-rails', '~> 3.2.1'
+  gem 'sass-rails',   '~> 6.0.0'
+  gem 'coffee-rails', '~> 5.0.0'
   gem 'uglifier', '>= 1.0.3'
 end
 
